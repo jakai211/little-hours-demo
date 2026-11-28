@@ -35,3 +35,7 @@ Production and QA run as separate Compose projects with independent image state.
 - [DEPLOYMENT.md](DEPLOYMENT.md): setup, rollback and evidence.
 
 The original `compose.yaml`, `routes.yml` and `setup-server.sh` are legacy HTTP examples. **Do not run them on the migrated server.** The fresh-server script is not a migration script.
+
+## Review 2 build
+
+Deployment Engineer / DevOps content and evidence were updated November 28, 2026. See [changes and actual checks](REVIEW2-CHECKS.md), [source provenance](PROJECT-SOURCES.md), and the [separate RAG build](https://github.com/jakai211/is373-devops-knowledge-assistant/tree/review2/build). Hosting remains unverified; existing deployment files are preserved.
