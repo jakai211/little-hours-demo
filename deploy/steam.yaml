@@ -1,0 +1,20 @@
+# Optional standalone service. Does not modify the portfolio or RAG containers.
+services:
+  steam-demo:
+    build: ../steam
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 128m
+    env_file:
+      - path: /etc/portfolio/steam.env
+        required: false
+    networks:
+      edge:
+        aliases: [portfolio-steam-demo]
+networks:
+  edge:
+    external: true
+    name: portfolio-edge
+

@@ -1,0 +1,16 @@
+# Merge these entries into the EXISTING live Traefik configuration only after QA.
+# Do not replace the live routes file: it may contain /rag/ routes absent from Git.
+http:
+  routers:
+    steam-demo:
+      rule: "Host(`j5port.duckdns.org`) && PathPrefix(`/api/steam/`)"
+      priority: 100
+      entryPoints: [websecure]
+      service: steam-demo
+      tls:
+        certResolver: letsencrypt
+  services:
+    steam-demo:
+      loadBalancer:
+        servers:
+          - url: http://portfolio-steam-demo:8080

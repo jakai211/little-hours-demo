@@ -35,3 +35,7 @@ Production and QA run as separate Compose projects with independent image state.
 - [DEPLOYMENT.md](DEPLOYMENT.md): setup, rollback and evidence.
 
 The original `compose.yaml`, `routes.yml` and `setup-server.sh` are legacy HTTP examples. **Do not run them on the migrated server.** The fresh-server script is not a migration script.
+
+## Redesign checkpoint (December 2026)
+
+The portfolio now includes dedicated About, Projects, Résumé, SteamTrophies project and demo pages, with shared assets. It loads Google Fonts with local system fallbacks. `steam/` contains the independent demo API. See [REDESIGN-CHECKPOINT.md](REDESIGN-CHECKPOINT.md) for verification results, outstanding checks and optional service setup. Existing deployment configuration remains intact; do not deploy until the checkpoint's RAG and image checks pass.
