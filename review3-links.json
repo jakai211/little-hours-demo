@@ -1,0 +1,76 @@
+{
+  "checkedAt": "2026-12-09T01:50:42.203Z",
+  "scope": "HTTP reachability of project, evidence and contact URLs. HTTP 200 alone does not establish correctness or contact ownership.",
+  "results": [
+    {
+      "url": "https://j5port.duckdns.org/",
+      "status": 200,
+      "finalUrl": "https://j5port.duckdns.org/"
+    },
+    {
+      "url": "https://j5port.duckdns.org/rag/",
+      "status": 200,
+      "finalUrl": "https://j5port.duckdns.org/rag/"
+    },
+    {
+      "url": "https://j5port-qa.duckdns.org/",
+      "status": 200,
+      "finalUrl": "https://j5port-qa.duckdns.org/"
+    },
+    {
+      "url": "https://github.com/jakai211",
+      "status": 200,
+      "finalUrl": "https://github.com/jakai211"
+    },
+    {
+      "url": "https://www.linkedin.com/in/jakai211/",
+      "status": 999,
+      "finalUrl": "https://www.linkedin.com/in/jakai211"
+    },
+    {
+      "url": "https://github.com/jakai211/LanHubHelper",
+      "status": 200,
+      "finalUrl": "https://github.com/jakai211/LanHubHelper"
+    },
+    {
+      "url": "https://github.com/jakai211/CrossTunes",
+      "status": 200,
+      "finalUrl": "https://github.com/jakai211/CrossTunes"
+    },
+    {
+      "url": "https://sathvik-alla.github.io/is373-linux-help-assistant/",
+      "status": 200,
+      "finalUrl": "https://sathvik-alla.github.io/is373-linux-help-assistant/"
+    },
+    {
+      "url": "https://github.com/Sathvik-Alla/is373-linux-help-assistant/tree/review2/rag-build",
+      "status": 200,
+      "finalUrl": "https://github.com/Sathvik-Alla/is373-linux-help-assistant/tree/review2/rag-build"
+    },
+    {
+      "url": "https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/review2/rag-build/BUILD.md",
+      "status": 200,
+      "finalUrl": "https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/review2/rag-build/BUILD.md"
+    },
+    {
+      "url": "https://github.com/Sathvik-Alla/is373-linux-help-assistant/issues/1",
+      "status": 200,
+      "finalUrl": "https://github.com/Sathvik-Alla/is373-linux-help-assistant/issues/1"
+    },
+    {
+      "url": "https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/review2/rag-build/evidence/evaluation.json",
+      "status": 200,
+      "finalUrl": "https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/review2/rag-build/evidence/evaluation.json"
+    },
+    {
+      "url": "https://github.com/Sathvik-Alla/is373-linux-help-assistant/pull/3",
+      "status": 200,
+      "finalUrl": "https://github.com/Sathvik-Alla/is373-linux-help-assistant/pull/3"
+    },
+    {
+      "url": "https://github.com/Sathvik-Alla/is373-linux-help-assistant/pull/4",
+      "status": 200,
+      "finalUrl": "https://github.com/Sathvik-Alla/is373-linux-help-assistant/pull/4"
+    }
+  ]
+}
