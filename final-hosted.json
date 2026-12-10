@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-12-10T16:47:41.981643+00:00",
+  "observer": "Codex HTTPS checks from server",
+  "pages": [
+    {
+      "url": "https://j5port.duckdns.org/",
+      "status": 200,
+      "sha256": "ee013c5dcacb601f7019fae8c46b68aec3e3a8517318f2ac1f2dd658fb2d7241",
+      "matchesDeployedFile": true
+    },
+    {
+      "url": "https://j5port.duckdns.org/final/",
+      "status": 200,
+      "sha256": "e04980f310bce695d453b36cafb7c953e5f5b7ce5217f8998c0b0dff4c3ad244",
+      "matchesDeployedFile": true
+    },
+    {
+      "url": "https://j5port.duckdns.org/articles/portfolio/",
+      "status": 200,
+      "sha256": "6c1ea8d3f1f850abac690af345960fac55c19dfd0af965ceb66b0d0ddcee7406",
+      "matchesDeployedFile": true
+    },
+    {
+      "url": "https://j5port.duckdns.org/articles/rag/",
+      "status": 200,
+      "sha256": "b25435512e5265bc81e9d984289001b7ba4aec219c23a724400be32556909cbd",
+      "matchesDeployedFile": true
+    },
+    {
+      "url": "https://j5port.duckdns.org/rag/",
+      "status": 200
+    },
+    {
+      "url": "https://j5port.duckdns.org/rag/api/status",
+      "status": 200
+    }
+  ]
+}
