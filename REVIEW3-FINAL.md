@@ -12,3 +12,5 @@ Published source `76346891f912f1069597bfd7c18fdeec04431c4e` from `review3/live-f
 - No fresh CI pass is claimed for this branch: its target `review2/devops-evidence` is outside the workflow PR trigger. Earlier multipage CI is historical, not validation of this release. The actual final checks are local validator plus hosted content identity/browser/HTTP checks.
 
 The proxy, calculator and portfolio containers were retained. The separate RAG container was restarted for the assignment persistence check; its data and routes recovered. No system package upgrades or account/permission changes were made. No learner observation or personal reflection was invented.
+
+[Review 4 peer feedback and change](REVIEW4.md).
